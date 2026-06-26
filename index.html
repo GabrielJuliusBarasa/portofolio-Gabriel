@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gabriel Julius Barasa – Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="portopolio.css">
+</head>
+<body class="dark">
+
+    <!-- ───── CURSOR GLOW ───── -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- ───── NAVBAR ───── -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-inner">
+            <a href="#home" class="nav-brand">Gabriel<span class="dot">.</span></a>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home"    class="nav-link active" data-section="home">Home</a></li>
+                <li><a href="#about"   class="nav-link"        data-section="about">About</a></li>
+                <li><a href="#skills"  class="nav-link"        data-section="skills">Skills</a></li>
+                <li><a href="#projects" class="nav-link"       data-section="projects">Projects</a></li>
+                <li><a href="#contact" class="nav-link"        data-section="contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <i class="fa-solid fa-moon" id="themeIcon"></i>
+                </button>
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ───── HOME ───── -->
+    <section id="home" class="section section-home">
+        <div class="noise-overlay"></div>
+        <div class="home-content">
+            <div class="home-text">
+                <span class="eyebrow"><span class="pulse"></span>Available for Opportunity</span>
+                <h1 class="home-title">
+                    Gabriel<br>
+                    <span class="outline-text">Julius</span><br>
+                    Barasa
+                </h1>
+                <p class="home-sub">Mahasiswa Informatika · Calon Programmer Profesional</p>
+                <p class="home-bio">Berfokus pada pengembangan perangkat lunak inovatif dan memecahkan masalah kompleks dengan logika pemrograman yang efisien.</p>
+                <div class="home-cta">
+                    <a href="#projects" class="btn btn-primary">Lihat Project</a>
+                    <a href="#contact"  class="btn btn-ghost">Hubungi Saya</a>
+                </div>
+            </div>
+            <div class="home-avatar">
+                <div class="avatar-ring">
+                    <img src="WhatsApp Image 2026-06-07 at 20.01.12.jpeg" alt="Gabriel Julius Barasa" class="avatar-img">
+                </div>
+                <div class="avatar-card">
+                    <i class="fa-solid fa-code"></i>
+                    <span>Informatika</span>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-hint">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- ───── ABOUT ───── -->
+    <section id="about" class="section section-about">
+        <div class="container">
+            <div class="section-label">01 — About</div>
+            <h2 class="section-title">Tentang <span class="accent">Saya</span></h2>
+            <div class="about-grid">
+                <div class="about-bio-col">
+                    <p>Halo! Saya <strong>Gabriel Julius Barasa</strong>, biasa dipanggil <strong>Biel</strong>. Saya adalah mahasiswa aktif Program Studi Informatika di <strong>Universitas Satya Terra Bhinneka</strong>, Medan.</p>
+                    <p>Saya memiliki minat kuat di bidang pengembangan perangkat lunak dan selalu berusaha menghadirkan solusi yang efisien dan inovatif. Saya percaya bahwa teknologi adalah alat untuk membuat dunia menjadi tempat yang lebih baik.</p>
+                    <p>Di luar kuliah, saya pernah bekerja sebagai staf gudang di Toko Setia, di mana saya belajar tentang manajemen inventori dan kerja tim.</p>
+                </div>
+                <div class="about-cards-col">
+                    <div class="info-card">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <div>
+                            <span class="info-label">Lokasi</span>
+                            <span class="info-value">Medan, Sumatera Utara</span>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                        <div>
+                            <span class="info-label">Pendidikan</span>
+                            <span class="info-value">S1 Informatika – Universitas Satya Terra Bhinneka</span>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <i class="fa-solid fa-briefcase"></i>
+                        <div>
+                            <span class="info-label">Status</span>
+                            <span class="info-value">Terbuka untuk Kesempatan</span>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <i class="fa-solid fa-envelope"></i>
+                        <div>
+                            <span class="info-label">Email</span>
+                            <span class="info-value">barasaaku@gmail.com</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Education Timeline -->
+            <div class="edu-section">
+                <h3 class="subsection-title"><i class="fa-solid fa-graduation-cap"></i> Riwayat Pendidikan</h3>
+                <div class="edu-timeline">
+                    <div class="edu-item" data-anim>
+                        <div class="edu-dot"></div>
+                        <div class="edu-content">
+                            <span class="edu-year">SD</span>
+                            <h4>SD Negeri 067774</h4>
+                        </div>
+                    </div>
+                    <div class="edu-item" data-anim>
+                        <div class="edu-dot"></div>
+                        <div class="edu-content">
+                            <span class="edu-year">SMP</span>
+                            <h4>SMP Negeri 15 Medan</h4>
+                        </div>
+                    </div>
+                    <div class="edu-item" data-anim>
+                        <div class="edu-dot"></div>
+                        <div class="edu-content">
+                            <span class="edu-year">SMA</span>
+                            <h4>SMA Negeri 13 Medan</h4>
+                            <p>Jurusan MIA</p>
+                        </div>
+                    </div>
+                    <div class="edu-item active" data-anim>
+                        <div class="edu-dot"></div>
+                        <div class="edu-content">
+                            <span class="edu-year">S1 · Sekarang</span>
+                            <h4>Universitas Satya Terra Bhinneka</h4>
+                            <p>Program Studi Informatika</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ───── SKILLS ───── -->
+    <section id="skills" class="section section-skills">
+        <div class="container">
+            <div class="section-label">02 — Skills</div>
+            <h2 class="section-title">Keahlian <span class="accent">Saya</span></h2>
+            <div class="skills-grid">
+                <div class="skill-category" data-anim>
+                    <div class="skill-cat-header">
+                        <div class="skill-cat-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                        <h3>Hard Skills</h3>
+                    </div>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <div class="skill-meta">
+                                <i class="fa-brands fa-python"></i>
+                                <span>Python</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-fill" data-width="65"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-meta">
+                                <i class="fa-solid fa-code"></i>
+                                <span>Visual Studio Code</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-fill" data-width="75"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-meta">
+                                <i class="fa-brands fa-html5"></i>
+                                <span>HTML & CSS</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-fill" data-width="60"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category" data-anim>
+                    <div class="skill-cat-header">
+                        <div class="skill-cat-icon"><i class="fa-solid fa-lightbulb"></i></div>
+                        <h3>Soft Skills</h3>
+                    </div>
+                    <div class="skill-list">
+                        <div class="skill-item">
+                            <div class="skill-meta">
+                                <i class="fa-solid fa-pen-nib"></i>
+                                <span>Desain Grafis (Canva)</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-fill" data-width="70"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-meta">
+                                <i class="fa-solid fa-brain"></i>
+                                <span>Problem Solving</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-fill" data-width="72"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <div class="skill-meta">
+                                <i class="fa-solid fa-users"></i>
+                                <span>Kerja Tim</span>
+                            </div>
+                            <div class="skill-bar">
+                                <div class="skill-fill" data-width="80"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category cert-card" data-anim>
+                    <div class="skill-cat-header">
+                        <div class="skill-cat-icon"><i class="fa-solid fa-award"></i></div>
+                        <h3>Sertifikat</h3>
+                    </div>
+                    <div class="cert-item">
+                        <img src="certificate_PelayananKesehatan_GabrielJuliusBarasa_page-0001.jpg" alt="Sertifikat SDGs Kesehatan" class="cert-thumb">
+                        <div class="cert-meta">
+                            <h4>Sertifikat SDGs Kesehatan</h4>
+                            <span class="cert-badge">2026</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ───── PROJECTS ───── -->
+    <section id="projects" class="section section-projects">
+        <div class="container">
+            <div class="section-label">03 — Projects</div>
+            <h2 class="section-title">Project <span class="accent">Saya</span></h2>
+            <p class="section-desc">Beberapa project yang sedang saya kerjakan atau rencanakan sebagai bagian dari perjalanan belajar saya.</p>
+            <div class="projects-grid">
+                <div class="project-card" data-anim>
+                    <div class="project-tag">Python</div>
+                    <h3>Program Kalkulator</h3>
+                    <p>Aplikasi kalkulator sederhana berbasis Python yang mendukung operasi aritmatika dasar dengan antarmuka command-line yang ramah pengguna.</p>
+                    <div class="project-footer">
+                        <div class="project-stack">
+                            <span><i class="fa-brands fa-python"></i> Python</span>
+                        </div>
+                        <span class="project-status">Selesai</span>
+                    </div>
+                </div>
+                <div class="project-card" data-anim>
+                    <div class="project-tag">Web</div>
+                    <h3>Portfolio Website</h3>
+                    <p>Website portofolio pribadi ini — dibangun dengan HTML, CSS, dan JavaScript vanilla untuk menampilkan profil dan keahlian secara profesional.</p>
+                    <div class="project-footer">
+                        <div class="project-stack">
+                            <span><i class="fa-brands fa-html5"></i> HTML</span>
+                            <span><i class="fa-brands fa-css3"></i> CSS</span>
+                            <span><i class="fa-brands fa-js"></i> JS</span>
+                        </div>
+                        <span class="project-status in-progress">In Progress</span>
+                    </div>
+                </div>
+                <div class="project-card project-card-coming" data-anim>
+                    <div class="project-tag">Coming Soon</div>
+                    <h3>Project Berikutnya</h3>
+                    <p>Saya sedang mengeksplorasi ide-ide baru dan akan segera menambahkan project terbaru di sini. Stay tuned!</p>
+                    <div class="project-footer">
+                        <div class="project-stack">
+                            <span><i class="fa-solid fa-ellipsis"></i> TBD</span>
+                        </div>
+                        <span class="project-status">Upcoming</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ───── CONTACT ───── -->
+    <section id="contact" class="section section-contact">
+        <div class="container">
+            <div class="section-label">04 — Contact</div>
+            <h2 class="section-title">Mari <span class="accent">Terhubung</span></h2>
+            <p class="section-desc">Punya pertanyaan atau ingin bekerja sama? Jangan ragu untuk menghubungi saya melalui salah satu kanal berikut.</p>
+            <div class="contact-layout">
+                <div class="contact-links">
+                    <a href="mailto:barasaaku@gmail.com" class="contact-link-card">
+                        <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+                        <div>
+                            <span class="contact-link-label">Email</span>
+                            <span class="contact-link-value">barasaaku@gmail.com</span>
+                        </div>
+                        <i class="fa-solid fa-arrow-right contact-arrow"></i>
+                    </a>
+                    <a href="https://wa.me/6281326483299" target="_blank" class="contact-link-card">
+                        <div class="contact-icon green"><i class="fa-brands fa-whatsapp"></i></div>
+                        <div>
+                            <span class="contact-link-label">WhatsApp</span>
+                            <span class="contact-link-value">+62 813-2648-3299</span>
+                        </div>
+                        <i class="fa-solid fa-arrow-right contact-arrow"></i>
+                    </a>
+                    <div class="contact-link-card no-link">
+                        <div class="contact-icon orange"><i class="fa-solid fa-location-dot"></i></div>
+                        <div>
+                            <span class="contact-link-label">Lokasi</span>
+                            <span class="contact-link-value">Medan, Sumatera Utara</span>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form" id="contactForm" novalidate>
+                    <div class="form-group">
+                        <label for="name">Nama</label>
+                        <input type="text" id="name" placeholder="Nama kamu" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" placeholder="email@kamu.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Pesan</label>
+                        <textarea id="message" rows="4" placeholder="Tuliskan pesanmu di sini..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary full-w" id="submitBtn">
+                        <i class="fa-solid fa-paper-plane"></i> Kirim Pesan
+                    </button>
+                    <p class="form-note" id="formNote"></p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ───── FOOTER ───── -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <span class="footer-brand">Gabriel<span class="dot">.</span></span>
+            <span class="footer-copy">© 2026 Gabriel Julius Barasa<i class="fa-solid fa-heart"></i></span>
+            <button class="back-to-top" id="backToTop" aria-label="Back to top">
+                <i class="fa-solid fa-arrow-up"></i>
+            </button>
+        </div>
+    </footer>
+
+    <script src="portopolio.js"></script>
+</body>
+</html>
